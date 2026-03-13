@@ -4,23 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <title>Alterar texto </title>
+    <title>Lista Dinâmica</title>
 </head>
 <body>
-    <h1 class="fw-bold text-center mb-4 bg-info">Alterar Texto Bem Facil</h1>
+    <h1 class="fw-bold text-center mb-4 bg-info p-3">Lista Dinâmica de Itens Legais</h1>
 
-    <div>
-        <h4 id="textoAlterado" class="card-title, text-center p-5 ">
-            Texto bem legal
-        </h4>
-
-            <div class=" card-body d-flex justify-content-center p-4 ">
-            <button id="btnMudar" class="btn btn-info">Quer alterar o texto legal</button>
-            <button id="btnReset" class="btn btn-secondary ms-2">
-              Resetar
-             </button>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="mb-3">
+                    <input type="text" id="itemLista" class="form-control" placeholder="Tarefas para hoje!!!">
+                    <button id="btnAdicionar" class="btn btn-info mt-4">Adicionar</button>
+                </div>
+                <ul id="lista" class="list-group"></ul>
             </div>
+        </div>
     </div>
-   <script src="script.js" ></script>
+   <script src="script.js"></script>
 </body>
 </html>

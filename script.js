@@ -1,10 +1,14 @@
-let textoAlterado = document.getElementById("textoAlterado")
-let btnMudar = document.getElementById("btnMudar")
-let btnReset = document.querySelector("#btnReset");
+const itemLista = document.getElementById('itemLista');
+const btnAdicionar = document.getElementById('btnAdicionar');
+const lista = document.getElementById('lista');
 
-btnMudar.addEventListener('click', () => {
-    textoAlterado.textContent = "texto bem legal só que melhor"
-})
-btnReset.addEventListener('click', () => {
-    textoAlterado.textContent = "Texto bem legal"
-})
+btnAdicionar.addEventListener('click', () => {
+    const itemText = itemLista.value.trim();
+    if (itemText !== '') {
+        const li = document.createElement('li');
+        li.className = 'list-group-item';
+        li.textContent = itemText;
+        lista.appendChild(li);
+        itemLista.value = '';
+    }
+});
