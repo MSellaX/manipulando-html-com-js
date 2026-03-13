@@ -12,10 +12,22 @@ btnAdicionar.addEventListener('click', () => {
     }
 
     const li = document.createElement('li');
-    li.className = 'list-group-item d-flex justify-content-between align-items-center';
+    li.className = 'list-group-item d-flex  justify-content-between align-items-center';
 
-    const tarefa = document.createElement('tarefa');
-    tarefa.textContent = tarefaText;
+    const checkbox = document.createElement('input');
+    checkbox.type = 'checkbox';
+    checkbox.className = 'form-check-input me-2';
+
+    const tarefaTexto = document.createElement('span');
+    tarefaTexto.textContent = tarefaText;
+
+    checkbox.addEventListener('change', () => {
+        if (checkbox.checked) {
+            li.classList.add('completed');
+        } else {
+            li.classList.remove('completed');
+        }
+    });
 
     const btnRemover = document.createElement('button');
     btnRemover.type = 'button';
@@ -25,8 +37,9 @@ btnAdicionar.addEventListener('click', () => {
     btnRemover.addEventListener('click', () => {
         listaTarefas.removeChild(li);
     });
-
-    li.appendChild(tarefa);
+   
+    li.appendChild(checkbox);
+    li.appendChild(tarefaTexto); 
     li.appendChild(btnRemover);
     listaTarefas.appendChild(li);
 
